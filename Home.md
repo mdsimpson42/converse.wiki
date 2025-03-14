@@ -5,3 +5,7 @@ This wiki will provide additional information about the site, including detailed
 - Adding a Blog Post
 - Adding an Author Page
 - Adding Post Tags
+
+## Development
+
+More information about the development of the site, along with some useful links, can be found on [this page].
