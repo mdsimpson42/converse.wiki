@@ -8,4 +8,4 @@ This wiki will provide additional information about the site, including detailed
 
 ## Development
 
-More information about the development of the site, along with some useful links, can be found on [this page].
+More information about the development of the site, along with some useful links, can be found on [this page](https://github.com/mdsimpson42/mental-health-rsesource/wiki/Development).
