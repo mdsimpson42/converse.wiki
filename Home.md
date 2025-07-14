@@ -4,7 +4,7 @@ This wiki will provide additional information about the site, including detailed
 
 - [Adding a Blog Post](Adding-a-Blog-Post)
 - [Adding an Author Page](Add-an-author-page)
-- [Adding Post Tags]
+- [Adding Post Tags](Adding-post-tags)
 
 ## Development
 
