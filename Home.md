@@ -3,7 +3,7 @@ Welcome to the Mental Health RSEsource wiki!
 This wiki will provide additional information about the site, including detailed instructions for adding content.
 
 - [Adding a Blog Post](Adding-a-Blog-Post)
-- [Adding an Author Page]
+- [Adding an Author Page](Add-an-author-page)
 - [Adding Post Tags]
 
 ## Development
