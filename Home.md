@@ -15,6 +15,12 @@ You can also add new tags/categories, if you want to tag your post with a tag th
 - [Adding a Post Category](Adding-post-category)
 - [Adding Post Tags](Adding-post-tags)
 
+## Adding Projects/Communities
+
+To add a project or community to the resources page:
+
+- [Adding a Project/Community](Add-a-project)
+
 ## Development
 
 More information about the development of the site, along with some useful links, can be found on [this page](https://github.com/mdsimpson42/mental-health-rsesource/wiki/Development).
